@@ -1,0 +1,18 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.655317738872069,
+          52.15530058393855
+        ]
+      },
+      "properties": {
+        "naam": "Rooms Katholieke Basisschool 't Spinnewiel in Alphen aan de rijn"
+      }
+    }
+  ]
+}
